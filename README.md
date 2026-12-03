@@ -1,0 +1,1 @@
+# shimizukazumaj6web.github.io
